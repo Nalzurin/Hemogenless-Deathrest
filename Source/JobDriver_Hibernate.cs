@@ -65,7 +65,7 @@ namespace Hibernation
             {
                 if (pawn.IsHashIntervalTick(160, delta))
                 {
-                    MoteMaker.MakeAttachedOverlay(pawn, ThingDefOf.Mote_Deathresting, new Vector3(0f, pawn.story.bodyType.bedOffset).RotatedBy(pawn.Rotation));
+                    MoteMaker.MakeAttachedOverlay(pawn, DefOfs.Mote_Hibernating, new Vector3(0f, pawn.story.bodyType.bedOffset).RotatedBy(pawn.Rotation));
                 }
             });
             yield return toil2;

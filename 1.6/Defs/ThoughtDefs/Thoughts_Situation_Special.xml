@@ -7,7 +7,7 @@
     <stages>
       <li>
         <label>hibernation exhaustion</label>
-        <description>The sleep calls and I fall weary. The world's pall makes all so dreary. I need to hibernatet.</description>
+        <description>The sleep calls and I fall weary. The world's pall makes all so dreary. I need to hibernate.</description>
         <baseMoodEffect>-12</baseMoodEffect>
       </li>
     </stages>

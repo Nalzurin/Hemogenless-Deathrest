@@ -15,5 +15,6 @@ namespace Hibernation
         public static HediffDef HibernationExhaustion;
         public static HediffDef InterruptedHibernation;
         public static JobDef Hibernate;
+        public static ThingDef Mote_Hibernating;
     }
 }

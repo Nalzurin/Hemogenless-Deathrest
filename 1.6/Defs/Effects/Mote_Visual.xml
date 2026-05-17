@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="MoteBase">
+		<defName>Mote_Hibernating</defName>
+		<thingClass>MoteAttached</thingClass>
+		<altitudeLayer>MoteOverhead</altitudeLayer>
+		<mote>
+			<fadeInTime>0.35</fadeInTime>
+			<fadeOutTime>1.8</fadeOutTime>
+			<solidTime>0.1</solidTime>
+		</mote>
+		<graphicData>
+			<graphicClass>Graphic_PawnBodySilhouette</graphicClass>
+			<color>(1, 1, 1, 0.35)</color>
+			<shaderType>MotePawnBodyColor</shaderType>
+			<texPath>Things/Mote/Transparent</texPath>
+		</graphicData>
+	</ThingDef>
+</Defs>

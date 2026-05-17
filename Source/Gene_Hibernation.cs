@@ -13,7 +13,7 @@ namespace Hibernation
     {
         public int hibernationTicks;
 
-        public bool autoWake;
+        public bool autoWake = true;
 
         private bool notifiedWakeOK;
 
